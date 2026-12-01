@@ -29,6 +29,42 @@ python calculator.py 2 ** 8
 
 Supported operators: `+`, `-`, `*` (or `x`), `/`, `%`, `**`
 
+## The `multiply()` function
+
+[`calculator.py`](./calculator.py) exposes a named `multiply()` function that
+powers the `*` and `x` operators:
+
+```python
+def multiply(a, b):
+    """Return the product of a and b."""
+    return a * b
+```
+
+### Usage
+
+```python
+from calculator import multiply
+
+multiply(6, 7)      # 42
+multiply(3, 4.5)    # 13.5
+multiply(-2, 8)     # -16
+```
+
+| Parameter | Type        | Description       |
+|-----------|-------------|-------------------|
+| `a`       | int / float | First factor      |
+| `b`       | int / float | Second factor     |
+
+**Returns:** the product `a * b` (int or float, following Python numeric rules).
+
+### Demo
+
+Run the included demo script to see it in action:
+
+```
+python main.py
+```
+
 ## Running tests
 
 ```
