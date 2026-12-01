@@ -1,6 +1,6 @@
 import unittest
 
-from calculator import calculate, format_result, parse_expression
+from calculator import calculate, format_result, multiply, parse_expression
 
 
 class TestCalculate(unittest.TestCase):
@@ -21,6 +21,11 @@ class TestCalculate(unittest.TestCase):
     def test_unsupported_operator(self):
         with self.assertRaises(ValueError):
             calculate(1, "?", 2)
+
+    def test_multiply_function(self):
+        self.assertEqual(multiply(6, 7), 42)
+        self.assertEqual(multiply(-2, 3.5), -7.0)
+        self.assertEqual(multiply(0, 99), 0)
 
 
 class TestParseExpression(unittest.TestCase):

@@ -9,11 +9,16 @@ Supported operators: + - * / % ** (power)
 
 import sys
 
+def multiply(a, b):
+    """Return the product of a and b."""
+    return a * b
+
+
 OPERATORS = {
     "+": lambda a, b: a + b,
     "-": lambda a, b: a - b,
-    "*": lambda a, b: a * b,
-    "x": lambda a, b: a * b,
+    "*": multiply,
+    "x": multiply,
     "/": lambda a, b: a / b,
     "%": lambda a, b: a % b,
     "**": lambda a, b: a ** b,
